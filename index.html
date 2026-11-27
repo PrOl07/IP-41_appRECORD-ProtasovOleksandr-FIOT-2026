@@ -16,17 +16,19 @@
          ===================================================== -->
 
     <header class="page-header">
+        <div class="header-center">
+            <h1>ЗВІТИ З ЛАБОРАТОРНИХ РОБІТ</h1>
+            <h2>
+                з дисципліни «Веборієнтовані технології. Frontend розробка»
+            </h2>
+            <p class="student-info">
+                Виконавець: студент групи ІП-41 Протасов Олександр Олексійович
+            </p>
+        </div>
 
-        <h1>ЗВІТИ З ЛАБОРАТОРНИХ РОБІТ</h1>
-
-        <h2>
-            з дисципліни «Веборієнтовані технології. Frontend розробка»
-        </h2>
-
-        <p class="student-info">
-            Виконавець: студент групи ІП-41 Протасов Олександр Олексійович
-        </p>
-
+        <div class="student-photo">
+            <img src="images/photo.jpg" alt="Фото студента">
+        </div>
     </header>
 
 
@@ -203,7 +205,7 @@
                         <h3>Жива сторінка WEB-застосунку</h3>
 
                         <p>
-                            <a href="https://prol07.github.io/IP-41_appWEB-ProtasovOleksandr-FIOT-2026/" target="_blank">
+                            <a href="#" target="_blank">
                                 Жива сторінка WEB-застосунку
                             </a>
                         </p>
@@ -239,7 +241,7 @@
                         <h3>Жива сторінка самостійних робіт</h3>
 
                         <p>
-                            <a href="https://prol07.github.io/IP-41_INDEPENDENT-ProtasovOleksandr-FIOT-2026/" target="_blank">
+                            <a href="#" target="_blank">
                                 Жива сторінка самостійних робіт
                             </a>
                         </p>
@@ -608,7 +610,7 @@
                         <h3>Результат виконання</h3>
 
                         <img
-                            src="example.png"
+                            src="images/lab1/example.png"
                             alt="Скріншот HTML-зображення"
                             class="report-image"
                         >
@@ -1211,11 +1213,73 @@
             <!-- РЕЗЮМЕ -->
 
             <section id="lab2-resume" class="report-section">
-                <h2>Стильове оформлення резюме</h2>
+    <h2>Стильове оформлення резюме</h2>
 
-                
+    <div class="resume-card">
+        <div class="resume-header">
+            <h3>Протасов Олександр Олексійович</h3>
+            <p class="resume-country">Україна</p>
+        </div>
 
-            </section>
+        <div class="resume-body">
+            <div class="resume-block">
+                <h4>Контактні дані</h4>
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:protasov.oleksandr_ip41@edu.kpi.ua">
+                        protasov.oleksandr_ip41@edu.kpi.ua
+                    </a>
+                </p>
+                <p>
+                    <strong>LinkedIn:</strong>
+                    <a href="https://linkedin.com/in/oleksandr-protasov-76b8033b6"
+                       target="_blank" rel="noopener noreferrer">
+                        linkedin.com/in/oleksandr-protasov-76b8033b6
+                    </a>
+                </p>
+            </div>
+
+            <div class="resume-block">
+                <h4>Освіта</h4>
+                <p><strong>Бакалавр</strong></p>
+                <p>Спеціальність: 121 – Інженерія програмного забезпечення</p>
+            </div>
+
+            <div class="resume-block">
+                <h4>Навички</h4>
+
+                <div class="resume-skills">
+                    <div class="resume-skill-column">
+                        <h5>Hard Skills</h5>
+                        <ul>
+                            <li>Product Management</li>
+                            <li>Requirements Analysis</li>
+                            <li>Product Backlog Management</li>
+                            <li>Agile Methodologies (Scrum)</li>
+                            <li>Project Planning</li>
+                            <li>User Story Writing</li>
+                            <li>Basic UI/UX Understanding</li>
+                            <li>Software Development Basics</li>
+                        </ul>
+                    </div>
+
+                    <div class="resume-skill-column">
+                        <h5>Soft Skills</h5>
+                        <ul>
+                            <li>Communication</li>
+                            <li>Team Collaboration</li>
+                            <li>Leadership</li>
+                            <li>Problem Solving</li>
+                            <li>Critical Thinking</li>
+                            <li>Time Management</li>
+                            <li>Decision Making</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
             <!-- ВИСНОВКИ -->
 
@@ -1256,6 +1320,398 @@
              ================================================= -->
 
         <section id="lab3" class="lab-content">
+
+            <div class="lab-title">
+                <h2>Лабораторна робота №3</h2>
+                <p>
+                    Верстка HTML-документу. Блокова верстка. Верстка засобами CSS та Flexbox.
+                    Адаптивна верстка. Медіа-запити. Метатег viewport.
+                </p>
+            </div>
+
+            <div class="lab-layout">
+
+                <aside class="side-navigation">
+                    <a href="#lab3-topic">Тема та мета</a>
+                    <a href="#lab3-task1">Завдання №1. Тип макету</a>
+                    <a href="#lab3-task2">Завдання №2. Таблична та блокова верстка</a>
+                    <a href="#lab3-task3">Завдання №3. Flexbox</a>
+                    <a href="#lab3-responsive">Адаптивна верстка</a>
+                    <a href="#lab3-files">Файлова структура</a>
+                    <a href="#lab3-conclusion">Висновки</a>
+                </aside>
+
+                <div class="lab-main-content">
+
+                    <section id="lab3-topic" class="report-section">
+                        <h2>Тема та мета лабораторної роботи</h2>
+                        <h3>Тема</h3>
+                        <p>
+                            Верстка HTML-документу. Блокова верстка. Верстка засобами CSS та Flexbox.
+                            Адаптивна верстка. Медіа-запити. Метатег viewport.
+                        </p>
+                        <h3>Мета</h3>
+                        <ul>
+                            <li>Придбати практичні навички верстки сторінок засобами CSS та Flexbox.</li>
+                            <li>З'ясувати переваги та недоліки фіксованих і гумових макетів.</li>
+                            <li>Навчитися створювати адаптивну верстку для різних розмірів екранів.</li>
+                            <li>Опанувати використання медіа-запитів, відносних одиниць вимірювання та метатега viewport.</li>
+                        </ul>
+                    </section>
+
+                    <section id="lab3-task1" class="report-section">
+                        <h2>Завдання №1. Вдосконалення макету власного сайту</h2>
+                        
+                        <p>
+                            <strong>Тип макету:</strong> адаптивний
+                        </p>
+                        <h3>Скріншот головної сторінки власного сайту</h3>
+                        <div class="report-image">
+                        <img
+                            src="images/lab3_1.png"
+                            alt="Головна сторінка вебзастосунку D&D Master's Screen"
+                            class="report-image"
+                        >
+                        </div>
+                    </section>
+
+                    <section id="lab3-task2" class="report-section">
+    <h2>Завдання №2. Таблична та блокова верстка</h2>
+
+    <p>
+        У завданні реалізовано чотири макети вебсторінки:
+        фіксовану та гумову табличну верстку (варіант 1),
+        а також фіксовану та гумову блокову верстку
+        з використанням плаваючих елементів (варіант 2).
+    </p>
+
+    <!-- ФІКСОВАНА ТАБЛИЧНА ВЕРСТКА -->
+    <h3>Фіксована таблична верстка — варіант 1</h3>
+
+    <p>
+        Макет створено за допомогою HTML-таблиці. Її ширина
+        становить 320 пікселів і не залежить від ширини
+        батьківського контейнера. Верхня та нижня комірки
+        об'єднані на три стовпці.
+    </p>
+
+    <div class="layout-example fixed-layout-wrapper">
+        <table class="layout-table fixed-table">
+            <tr>
+                <td colspan="3" class="layout-blue layout-top">
+                    <span>1</span>
+                </td>
+            </tr>
+            <tr>
+                <td class="layout-yellow layout-side">
+                    <span>5</span>
+                </td>
+                <td class="layout-white layout-center">
+                    <span>4</span>
+                </td>
+                <td class="layout-yellow layout-side">
+                    <span>2</span>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="3" class="layout-blue layout-bottom">
+                    <span>3</span>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ГУМОВА ТАБЛИЧНА ВЕРСТКА -->
+    <h3>Гумова таблична верстка — варіант 1</h3>
+
+    <p>
+        Структура таблиці аналогічна попередньому макету,
+        проте її ширина становить 100% від ширини батьківського
+        контейнера. Завдяки цьому таблиця автоматично змінює
+        розміри залежно від доступного простору.
+    </p>
+
+    <div class="layout-example fluid-layout-wrapper">
+        <table class="layout-table fluid-table">
+            <tr>
+                <td colspan="3" class="layout-blue layout-top">
+                    <span>1</span>
+                </td>
+            </tr>
+            <tr>
+                <td class="layout-yellow layout-side">
+                    <span>5</span>
+                </td>
+                <td class="layout-white layout-center">
+                    <span>4</span>
+                </td>
+                <td class="layout-yellow layout-side">
+                    <span>2</span>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="3" class="layout-blue layout-bottom">
+                    <span>3</span>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+<h3>Фіксована блокова верстка — варіант 2</h3>
+<p>
+    Фіксована блокова верстка створюється за допомогою блокових елементів
+    div та властивості float. Ширина контейнера і розміри його основних
+    елементів задаються фіксованими значеннями.
+</p>
+
+<div class="layout-example fixed-float-example">
+    <div class="block-header">
+        <span class="block-header-field"></span>
+        <strong>1</strong>
+    </div>
+
+    <div class="block-main">
+        <div class="block-left">2</div>
+
+        <div class="block-right">
+            <div class="block-red"></div>
+
+            <div class="block-content">
+                <div class="block-center">3</div>
+                <div class="block-blue">4</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="block-footer">5</div>
+</div>
+
+<h3>Гумова блокова верстка — варіант 2</h3>
+<p>
+    Гумова блокова верстка також використовує блокові елементи div
+    та властивість float, але ширина контейнера і його частин задається
+    у відсотках. Завдяки цьому макет адаптується до ширини батьківського
+    елемента.
+</p>
+
+<div class="layout-example fluid-float-example">
+    <div class="block-header">
+        <span class="block-header-field"></span>
+        <strong>1</strong>
+    </div>
+
+    <div class="block-main">
+        <div class="block-left">2</div>
+
+        <div class="block-right">
+            <div class="block-red"></div>
+
+            <div class="block-content">
+                <div class="block-center">3</div>
+                <div class="block-blue">4</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="block-footer">5</div>
+</div>
+
+    <p class="report-note">
+        У результаті реалізовано чотири макети з використанням
+        різних способів верстки. Табличні макети побудовані
+        на основі елементів table, tr і td, а блокові —
+        на основі div із застосуванням властивості float.
+        Різниця між фіксованою та гумовою версткою полягає
+        у способі визначення ширини елементів.
+    </p>
+
+</section>
+
+                    <section id="lab3-task3" class="report-section">
+                        <h2>Завдання №3. Верстка засобами CSS та Flexbox</h2>
+                        <p>
+                            Flexbox (Flexible Box Layout) — модель CSS, призначена для
+                            розташування елементів у рядок або колонку, їх вирівнювання
+                            та розподілу вільного простору всередині контейнера.
+                        </p>
+                        <h3>Основні властивості Flexbox</h3>
+                        <ul>
+                            <li><code>display: flex</code> — створює flex-контейнер.</li>
+                            <li><code>flex-direction</code> — задає напрямок головної осі.</li>
+                            <li><code>justify-content</code> — вирівнює елементи вздовж головної осі.</li>
+                            <li><code>align-items</code> — вирівнює елементи вздовж поперечної осі.</li>
+                            <li><code>flex-wrap</code> — дозволяє переносити елементи на наступний рядок.</li>
+                            <li><code>flex</code> — задає можливість елемента збільшуватися та зменшуватися.</li>
+                            <li><code>gap</code> — визначає проміжки між flex-елементами.</li>
+                        </ul>
+                        
+
+                    <div class="v4">
+    <p class="v4-label">Варіант 4</p>
+
+    <nav class="v4-nav">
+        <a href="#lab3-task3">Форми навчання</a>
+        <a href="#lab3-task3">Заходи</a>
+        <a href="#lab3-task3">Про Академію</a>
+        <a href="#lab3-task3">Контакти</a>
+        <select aria-label="Місто">
+            <option>Київ</option>
+            <option>Львів</option>
+            <option>Харків</option>
+            <option>Одеса</option>
+        </select>
+    </nav>
+
+    <section class="v4-hero">
+        <div class="v4-hero-text">
+            <p class="v4-kicker">КУРС ПРОГРАМУВАННЯ</p>
+            <h3 class="v4-hero-title">JAVA З ПРАЦЕВЛАШТУВАННЯМ:</h3>
+            <ul class="v4-points">
+                <li>
+                    <strong>СТАЖУВАННЯ В IT-КОМПАНІЇ</strong>
+                    <p>Покажи себе на ділі і ще до закінчення навчання ми спрямуємо тебе на стажування в IT-компанію.</p>
+                </li>
+                <li>
+                    <strong>ТРИ ВИПУСКНІ ПРОЄКТИ</strong>
+                    <p>Натренуєш наявні та будеш мати три проєкти у своєму портфоліо.</p>
+                </li>
+                <li>
+                    <strong>ІНТЕНСИВНІСТЬ</strong>
+                    <p>На відміну від інших курсів студенти вчаться в групах і щодня практикують отримані знання.</p>
+                </li>
+            </ul>
+        </div>
+        <div class="v4-hero-photo">
+            <span class="v4-bg-word">JAVA</span>
+            <img src="images/lab3/v4/hero.png" alt="Викладачка курсу">
+        </div>
+    </section>
+
+    <section class="v4-grads">
+        <h3>БІЛЬШЕ 800 ВИПУСКНИКІВ</h3>
+        <p class="v4-sub">ДОСЯГНИ УСПІХУ У IT-СФЕРІ</p>
+        <div class="v4-cards">
+            <article class="v4-card"><img src="images/lab3/v4/g1.jpg" alt="Анна"><span class="v4-play"></span><b class="v4-name">АННА</b><b class="v4-tag">JAVA<br>COMPLEX</b></article>
+            <article class="v4-card js"><img src="images/lab3/v4/g2.jpg" alt="Олі"><span class="v4-play"></span><b class="v4-name">ОЛІ</b><b class="v4-tag">JS<br>COMPLEX</b></article>
+            <article class="v4-card js"><img src="images/lab3/v4/g3.jpg" alt="Юрій"><span class="v4-play"></span><b class="v4-name">ЮРІЙ</b><b class="v4-tag">JS<br>COMPLEX</b></article>
+            <article class="v4-card"><img src="images/lab3/v4/g4.jpg" alt="Іван"><span class="v4-play"></span><b class="v4-name">ІВАН</b><b class="v4-tag">JAVA<br>COMPLEX</b></article>
+            <article class="v4-card js"><img src="images/lab3/v4/g5.jpg" alt="Артур"><span class="v4-play"></span><b class="v4-name">АРТУР</b><b class="v4-tag">JS<br>COMPLEX</b></article>
+            <article class="v4-card js"><img src="images/lab3/v4/g6.jpg" alt="Юрій"><span class="v4-play"></span><b class="v4-name">ЮРІЙ</b><b class="v4-tag">JS<br>COMPLEX</b></article>
+        </div>
+    </section>
+
+    <section class="v4-faq">
+        <p class="v4-faq-kicker">ЧОМУ ВАРТО НАМ ДОВІРЯТИ</p>
+        <h3>ЧАСТІ ЗАПИТАННЯ</h3>
+        <div class="v4-faq-body">
+            <div class="v4-faq-col">
+                <div class="v4-q"><span class="v4-num">01</span><div><b>ЧИ ПІДХОДИТЬ МЕНІ КУРС?</b><p>Так, курс розрахований на початківців: ми починаємо з основ і поступово переходимо до складних тем.</p></div></div>
+                <div class="v4-q"><span class="v4-num">02</span><div><b>ЧИ ПОТРІБЕН ДОСВІД?</b><p>Досвід не потрібен. Достатньо бажання вчитися та базових навичок роботи з комп'ютером.</p></div></div>
+                <div class="v4-q"><span class="v4-num">03</span><div><b>ЯК ПРОХОДИТЬ НАВЧАННЯ?</b><p>Заняття відбуваються в мініформаті з викладачем, а після кожної теми є практичні завдання.</p></div></div>
+            </div>
+            <img class="v4-faq-photo" src="images/lab3/v4/faq.png" alt="Викладачка">
+            <div class="v4-faq-col">
+                <div class="v4-q"><span class="v4-num">04</span><div><b>РЕЙТИНГ АКАДЕМІЇ</b><p>Академія входить до числа найкращих IT-шкіл, а випускники працюють у провідних компаніях.</p></div></div>
+                <div class="v4-q"><span class="v4-num">05</span><div><b>РОЗТЕРМІНУВАННЯ</b><p>Ти можеш розпочати навчання одразу, а оплату розподілити на зручні щомісячні платежі.</p></div></div>
+                <div class="v4-q"><span class="v4-num">06</span><div><b>ЧИ Є ГАРАНТІЯ ПРАЦЕВЛАШТУВАННЯ?</b><p>Ми допомагаємо зі стажуванням, резюме та співбесідами, а найкращі студенти отримують пропозиції.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="v4-banner">
+        <b>НАВЧАЙСЯ ЗАРАЗ, СПЛАЧУЙ ПОТІМ</b>
+        <span class="v4-badge">РОЗТЕРМІНУВАННЯ НА 24 МІСЯЦІ</span>
+    </div>
+</div>
+                    <section id="lab3-responsive" class="report-section">
+                        <h2>Адаптивна верстка. Медіа-запити</h2>
+                        <p>
+                            Адаптивна верстка дає змогу змінювати розташування та розміри
+                            елементів сторінки залежно від ширини екрана. Для цього застосовують
+                            гнучкі розміри, відносні одиниці вимірювання та медіа-запити CSS.
+                        </p>
+                        <h3>Метатег viewport</h3>
+                        <pre><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code></pre>
+                        <p>
+                            Метатег viewport задає ширину області перегляду відповідно до ширини
+                            пристрою та початковий масштаб сторінки.
+                        </p>
+                        <h3>Відносні одиниці вимірювання</h3>
+                        <ul>
+                            <li><code>%</code> — відсоток від відповідного значення батьківського елемента.</li>
+                            <li><code>em</code> — одиниця, пов'язана з розміром шрифту поточного контексту.</li>
+                            <li><code>rem</code> — одиниця, пов'язана з розміром шрифту кореневого елемента.</li>
+                            <li><code>vw</code> — один відсоток ширини області перегляду.</li>
+                            <li><code>vh</code> — один відсоток висоти області перегляду.</li>
+                        </ul>
+                        <h3>Брейкпоінти адаптивної верстки</h3>
+                        <table class="example-table">
+                            <thead>
+                                <tr><th>Версія</th><th>Ширина екрана</th><th>Зміни макету</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Десктопна</td><td>понад 1024 px</td><td>Дві колонки: навігація та основний вміст.</td></tr>
+                                <tr><td>Планшетна</td><td>701–1024 px</td><td>Зменшення відступів і ширини навігації.</td></tr>
+                                <tr><td>Мобільна</td><td>до 700 px</td><td>Навігація та вміст розташовуються вертикально.</td></tr>
+                            </tbody>
+                        </table>
+                        <h3>Приклад медіа-запитів</h3>
+                        <pre><code>/* Планшетні екрани */
+@media (max-width: 1024px) {
+    .lab-layout {
+        grid-template-columns: 180px minmax(0, 1fr);
+    }
+}
+
+/* Мобільні екрани */
+@media (max-width: 700px) {
+    .lab-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .side-navigation {
+        position: static;
+    }
+}
+
+/* Портретна орієнтація */
+@media (max-width: 480px) and (orientation: portrait) {
+    .page-header {
+        padding: 1rem;
+    }
+}</code></pre>
+                        <p>
+                            У третьому прикладі використано логічний оператор <code>and</code>:
+                            правила застосовуються лише тоді, коли одночасно виконується умова
+                            щодо максимальної ширини екрана та портретної орієнтації пристрою.
+                        </p>
+                        <h3>Пояснення адаптивних версій</h3>
+                        <ul>
+                            <li><strong>Десктопна:</strong> ліве меню та основна частина звіту розміщуються поруч.</li>
+                            <li><strong>Планшетна:</strong> зменшуються відступи й ширина бічної навігації.</li>
+                            <li><strong>Мобільна:</strong> навігація переходить над основним вмістом, а блоки займають доступну ширину.</li>
+                        </ul>
+                       
+                    </section>
+                
+                    <section id="lab3-conclusion" class="report-section">
+                        <h2>Висновки</h2>
+                        <p>
+                            Під час виконання лабораторної роботи було розглянуто принципи
+                            табличної та блокової верстки, відмінності фіксованих і гумових
+                            макетів, а також можливості Flexbox для вирівнювання та розташування
+                            елементів сторінки.
+                        </p>
+                        <p>
+                            Було опрацьовано адаптивну верстку, медіа-запити, відносні одиниці
+                            вимірювання, метатег viewport і логічні оператори. Отримані навички
+                            дають змогу створювати сторінки, що пристосовуються до різних
+                            розмірів екрана.
+                        </p>
+                    </section>
+
+                </div>
+            </div>
         </section>
 
 
@@ -1264,7 +1720,619 @@
              ================================================= -->
 
         <section id="lab4" class="lab-content">
-        </section>
+
+    <div class="lab-title">
+        <h2>Лабораторна робота №4</h2>
+        <p>
+            Основи JavaScript у HTML-документі. Шаблонні рядки.
+            Керування порядком обчислень. Масиви.
+            Методи масивів. Функції.
+        </p>
+    </div>
+
+    <div class="lab-layout">
+
+        <aside class="side-navigation">
+            <a href="#lab4-topic">Тема та мета</a>
+            <a href="#lab4-structure">Організація роботи</a>
+            <a href="#lab4-task1">Завдання 1. Знак числа</a>
+            <a href="#lab4-task2">Завдання 2. Пора року</a>
+            <a href="#lab4-task3">Завдання 3. Admin / User</a>
+            <a href="#lab4-task4">Завдання 4. Шаблонні рядки</a>
+            <a href="#lab4-task5">Завдання 5. Перевірка спаму</a>
+            <a href="#lab4-task6">Завдання 6. Фільтрація масиву</a>
+            <a href="#lab4-task7">Завдання 7. Варіант 7</a>
+            <a href="#lab4-task8">Завдання 8. Двовимірний масив</a>
+            <a href="#lab4-task9">Завдання 9. Гістограма</a>
+            <a href="#lab4-task10">Завдання 10. Авторизація</a>
+            <a href="#lab4-control">Контрольні запитання</a>
+            <a href="#lab4-conclusion">Висновки</a>
+        </aside>
+
+        <div class="lab-main-content">
+
+            <section id="lab4-topic" class="report-section">
+                <h2>Тема та мета</h2>
+
+                <h3>Тема</h3>
+                <p>
+                    Основи JavaScript у HTML-документі. Шаблонні рядки.
+                    Керування порядком обчислень. Масиви.
+                    Методи масивів. Функції.
+                </p>
+
+                <h3>Мета</h3>
+                <p>
+                    Придбати практичні навички роботи з конструкціями
+                    мови JavaScript, масивами та функціями у JS-сценаріях.
+                    Навчитися реалізовувати розгалуження, опрацьовувати
+                    введені дані та відображати результати роботи програм.
+                </p>
+
+                <p><strong>Варіант індивідуальних завдань:</strong> 7.</p>
+            </section>
+
+            <section id="lab4-structure" class="report-section">
+                <h2>Організація роботи</h2>
+
+                <p>
+                    Програмну логіку завдань винесено в
+                    <code>js/lesson-4.js</code>.
+                    Умови завдань розміщено в коментарях перед
+                    відповідними розв'язками.
+                </p>
+
+                <h3>Підключення JavaScript</h3>
+                <pre><code>&lt;script src="js/lesson-4.js"&gt;&lt;/script&gt;</code></pre>
+
+                <p>
+                    На сторінці виконання завдань передбачено кнопки
+                    запуску та блоки результатів. Для завдань із
+                    діалоговим введенням використано
+                    <code>prompt()</code> і <code>alert()</code>.
+                    Результати також можна переглядати в Console браузера.
+                </p>
+
+                
+            </section>
+
+            <section id="lab4-task1" class="report-section">
+                <h2>Завдання 1. Визначення знака числа</h2>
+
+                <p>
+                    Після введення числа програма визначає,
+                    чи є воно додатним, від'ємним або дорівнює нулю.
+                    Для вибору результату використовується
+                    умовний оператор <code>if...else</code>.
+                </p>
+
+                <h3>Принцип реалізації</h3>
+                <pre><code>// Визначити знак переданого числа.
+function getNumberSign(number) {
+    if (number &gt; 0) {
+        return "Додатне число";
+    }
+
+    if (number &lt; 0) {
+        return "Від'ємне число";
+    }
+
+    return "Число дорівнює нулю";
+}</code></pre>
+
+                <p>
+                    Під час отримання даних через <code>prompt()</code>
+                    потрібно окремо перевіряти скасування введення,
+                    порожній рядок і коректність перетворення на число.
+                </p>
+            </section>
+
+            <section id="lab4-task2" class="report-section">
+                <h2>Завдання 2. Визначення пори року</h2>
+
+                <p>
+                    За номером місяця визначається пора року.
+                    Для групування місяців використовується
+                    оператор <code>switch</code>.
+                </p>
+
+                <pre><code>// Визначити пору року за номером місяця.
+function getSeason(month) {
+    switch (month) {
+        case 12:
+        case 1:
+        case 2:
+            return "Зима";
+
+        case 3:
+        case 4:
+        case 5:
+            return "Весна";
+
+        case 6:
+        case 7:
+        case 8:
+            return "Літо";
+
+        case 9:
+        case 10:
+        case 11:
+            return "Осінь";
+
+        default:
+            return "Некоректний номер місяця";
+    }
+}</code></pre>
+            </section>
+
+            <section id="lab4-task3" class="report-section">
+                <h2>Завдання 3. Перевірка Admin / User</h2>
+
+                <p>
+                    Реалізація передбачає введення ролі користувача
+                    та перевірку відповідного пароля.
+                    У навчальному прикладі використано ролі
+                    <code>Admin</code> і <code>User</code>
+                    та паролі <code>AdminPass</code>
+                    і <code>UserPass</code>.
+                </p>
+
+                <h3>Алгоритм</h3>
+                <ol>
+                    <li>Отримати введену роль користувача.</li>
+                    <li>Перевірити, чи відповідає вона Admin або User.</li>
+                    <li>Отримати пароль для вибраної ролі.</li>
+                    <li>Порівняти його з очікуваним значенням.</li>
+                    <li>Вивести повідомлення про результат перевірки.</li>
+                </ol>
+            
+            </section>
+
+            <section id="lab4-task4" class="report-section">
+                <h2>Завдання 4. Функції та шаблонні рядки</h2>
+
+                <h3>Розрахунок вартості ремонтних дроїдів</h3>
+                <p>
+                    Функція <code>makeTransaction()</code> приймає
+                    кількість дроїдів і ціну одного дроїда,
+                    обчислює загальну вартість та формує повідомлення.
+                </p>
+
+                <h3>Повідомлення про доставку</h3>
+                <p>
+                    Функція <code>getShippingMessage()</code> отримує
+                    країну, вартість товару та вартість доставки.
+                    Загальна сума визначається додаванням
+                    вартості товару і доставки.
+                </p>
+
+                <h3>Приклад використання шаблонних рядків</h3>
+                <pre><code>const quantity = 5;
+const pricePerDroid = 3000;
+const totalPrice = quantity * pricePerDroid;
+
+console.log(`Кількість дроїдів: ${quantity}`);
+console.log(`Загальна вартість: ${totalPrice}`);</code></pre>
+            </section>
+
+            <section id="lab4-task5" class="report-section">
+                <h2>Завдання 5. Перевірка повідомлення на спам</h2>
+
+                <p>
+                    Функція <code>checkForSpam()</code> перевіряє,
+                    чи містить повідомлення слова
+                    <code>spam</code> або <code>sale</code>.
+                    Регістр символів не враховується.
+                </p>
+
+                <pre><code>// Перевірити наявність spam або sale незалежно від регістру.
+function checkForSpam(message) {
+    const normalizedMessage = message.toLowerCase();
+
+    return normalizedMessage.includes("spam")
+        || normalizedMessage.includes("sale");
+}</code></pre>
+            </section>
+
+            <section id="lab4-task6" class="report-section">
+                <h2>Завдання 6. Фільтрація числового масиву</h2>
+
+                <p>
+                    Функція <code>filterArray(numbers, value)</code>
+                    повертає новий масив чисел, які більші
+                    за передане значення.
+                </p>
+
+                <pre><code>// Повернути елементи numbers, які більші за value.
+function filterArray(numbers, value) {
+    const result = [];
+
+    for (let i = 0; i &lt; numbers.length; i++) {
+        if (numbers[i] &gt; value) {
+            result.push(numbers[i]);
+        }
+    }
+
+    return result;
+}</code></pre>
+            </section>
+
+            <section id="lab4-task7" class="report-section">
+                <h2>Завдання 7. Одновимірний масив — варіант 7</h2>
+
+                <h3>Умова</h3>
+                <ol>
+                    <li>
+                        Створити одновимірний масив.
+                        Знайти найбільший серед від'ємних
+                        та найменший серед додатних елементів.
+                        Застосувати функції.
+                    </li>
+                    <li>
+                        Упорядкувати масив за зменшенням методом вибору.
+                        Надрукувати вхідний і вихідний масиви.
+                    </li>
+                </ol>
+
+                <h3>Пошук елементів</h3>
+                <pre><code>// Знайти найбільший серед від'ємних елементів.
+function maxNegative(arr) {
+    let result = null;
+
+    for (const value of arr) {
+        if (value &lt; 0 &amp;&amp; (result === null || value &gt; result)) {
+            result = value;
+        }
+    }
+
+    return result;
+}
+
+// Знайти найменший серед додатних елементів.
+function minPositive(arr) {
+    let result = null;
+
+    for (const value of arr) {
+        if (value &gt; 0 &amp;&amp; (result === null || value &lt; result)) {
+            result = value;
+        }
+    }
+
+    return result;
+}</code></pre>
+
+                <p>
+                    Значення <code>null</code> означає,
+                    що елементів потрібного знака немає.
+                    Нуль не належить ані до додатних,
+                    ані до від'ємних чисел.
+                </p>
+
+                <h3>Сортування методом вибору</h3>
+                <pre><code>// Упорядкувати копію масиву за зменшенням методом вибору.
+function selectionSortDesc(arr) {
+    const result = [...arr];
+
+    for (let i = 0; i &lt; result.length - 1; i++) {
+        let maxIndex = i;
+
+        for (let j = i + 1; j &lt; result.length; j++) {
+            if (result[j] &gt; result[maxIndex]) {
+                maxIndex = j;
+            }
+        }
+
+        if (maxIndex !== i) {
+            [result[i], result[maxIndex]] =
+                [result[maxIndex], result[i]];
+        }
+    }
+
+    return result;
+}</code></pre>
+            </section>
+
+            <section id="lab4-task8" class="report-section">
+                <h2>Завдання 8. Двовимірний масив</h2>
+
+                <h3>Умова</h3>
+                <p>
+                    Створити двовимірний масив додатних і від'ємних
+                    випадкових чисел. Сформувати окремі масиви
+                    додатних та від'ємних елементів.
+                    Третій елемент масиву додатних чисел замінити
+                    від'ємним числом, уведеним через
+                    <code>prompt()</code>.
+                </p>
+
+                <h3>Основна частина алгоритму</h3>
+                <pre><code>const positives = [];
+const negatives = [];
+
+for (const row of matrix) {
+    for (const number of row) {
+        if (number &gt; 0) {
+            positives.push(number);
+        } else if (number &lt; 0) {
+            negatives.push(number);
+        }
+    }
+}
+
+// Перед заміною перевіряються:
+// 1. Наявність щонайменше трьох додатних елементів.
+// 2. Коректність введення.
+// 3. Від'ємний знак нового значення.
+if (positives.length &gt;= 3) {
+    const input = prompt("Введіть від'ємне число:");
+
+    if (input !== null &amp;&amp; input.trim() !== "") {
+        const number = Number(input);
+
+        if (Number.isFinite(number) &amp;&amp; number &lt; 0) {
+            positives[2] = number;
+        }
+    }
+}</code></pre>
+            </section>
+
+            <section id="lab4-task9" class="report-section">
+                <h2>Завдання 9. Гістограма — варіант 7</h2>
+
+                <h3>Умова</h3>
+                <p>
+                    Реалізувати введення довільної кількості чисел
+                    в елементи форми та побудову гістограми,
+                    нормалізованої за максимальним значенням.
+                </p>
+
+                <h3>Реалізація</h3>
+                <ul>
+                    <li>Додавання нового числового поля.</li>
+                    <li>Видалення останнього поля зі збереженням одного поля.</li>
+                    <li>Перевірка введених невід'ємних чисел.</li>
+                    <li>Визначення максимального значення.</li>
+                    <li>Створення стовпчиків пропорційної висоти.</li>
+                </ul>
+
+                <pre><code>// values — масив перевірених значень полів.
+// hist — контейнер гістограми.
+const maximum = Math.max(...values);
+
+if (maximum &gt; 0) {
+    values.forEach(value =&gt; {
+        const bar = document.createElement("div");
+
+        bar.className = "bar";
+        bar.style.height = `${value / maximum * 100}%`;
+        bar.textContent = value;
+
+        hist.appendChild(bar);
+    });
+}</code></pre>
+
+                <p>
+                    Найбільше значення відповідає повній висоті
+                    області побудови. Якщо всі значення нульові,
+                    нормалізація за максимумом неможлива,
+                    тому виводиться повідомлення.
+                </p>
+            </section>
+
+            <section id="lab4-task10" class="report-section">
+                <h2>Завдання 10. Вікно авторизації</h2>
+
+                <h3>Умова</h3>
+                <p>
+                    У власному вебзастосунку створити вікно авторизації
+                    з перевіркою валідності введених даних.
+                </p>
+
+                <h3>Рішення для D&amp;D Master's Screen</h3>
+                <p>
+                    Для вебзастосунку підготовлено модальне вікно
+                    з полями електронної пошти та пароля,
+                    кнопкою входу й повідомленнями про помилки.
+                    Передбачено перемикання видимості пароля.
+                </p>
+
+                <h3>Перевірки введення</h3>
+                <ul>
+                    <li>Обов'язкове заповнення полів.</li>
+                    <li>Перевірка формату електронної пошти.</li>
+                    <li>Перевірка мінімальної довжини пароля.</li>
+                    <li>Відображення повідомлень біля відповідних полів.</li>
+                </ul>
+                
+            </section>
+
+            <section id="lab4-control" class="report-section">
+                <h2>Відповіді на контрольні запитання</h2>
+
+                <ol>
+                    <li>
+                        <strong>Способи підключення JavaScript.</strong>
+                        Внутрішній код у script, зовнішній файл через
+                        атрибут src, код у HTML-атрибутах обробників подій.
+                        Для відокремлення логіки доцільно використовувати
+                        зовнішній файл.
+                    </li>
+                    <li>
+                        <strong>Призначення script.</strong>
+                        Вбудовує сценарій у документ або підключає
+                        зовнішній файл JavaScript.
+                    </li>
+                    <li>
+                        <strong>Типи даних.</strong>
+                        Примітиви: string, number, bigint, boolean,
+                        undefined, symbol, null. Окремий тип — object.
+                        Масиви та функції є об'єктами.
+                    </li>
+                    <li>
+                        <strong>Змінні.</strong>
+                        Іменовані прив'язки до значень.
+                        Оголошуються через let, const і var.
+                        Const забороняє переприсвоєння, але не зміну
+                        властивостей об'єкта.
+                    </li>
+                    <li>
+                        <strong>Шаблонні рядки.</strong>
+                        Рядкові літерали у зворотних лапках,
+                        які підтримують підстановку виразів і переноси рядків.
+                    </li>
+                    <li>
+                        <strong>Зворотні лапки.</strong>
+                        Позначають межі шаблонного рядка.
+                    </li>
+                    <li>
+                        <strong>Підстановка значень.</strong>
+                        Виконується конструкцією
+                        <code>${expression}</code>.
+                    </li>
+                    <li>
+                        <strong>Оператори.</strong>
+                        Виконують операції над значеннями.
+                        Основні категорії: арифметичні, присвоєння,
+                        порівняння, логічні, побітові, унарні та умовний.
+                    </li>
+                    <li>
+                        <strong>Пріоритет арифметичних операцій.</strong>
+                        Дужки визначають групування; піднесення до степеня
+                        має вищий пріоритет за множення, ділення й остачу,
+                        а вони — за додавання та віднімання.
+                        Степінь групується справа наліво.
+                    </li>
+                    <li>
+                        <strong>Круглі дужки.</strong>
+                        Явно задають групування частин виразу
+                        та змінюють стандартний порядок обчислень.
+                    </li>
+                    <li>
+                        <strong>Масив.</strong>
+                        Об'єкт для зберігання впорядкованої колекції.
+                        Приклад: <code>const values = [1, 2, 3];</code>.
+                    </li>
+                    <li>
+                        <strong>Доступ за індексом.</strong>
+                        Через квадратні дужки:
+                        <code>values[0]</code>.
+                    </li>
+                    <li>
+                        <strong>Початок індексації.</strong>
+                        Індекси починаються з нуля.
+                    </li>
+                    <li>
+                        <strong>Довжина масиву.</strong>
+                        Властивість length. У звичайному щільному масиві
+                        вона відповідає кількості елементів;
+                        розріджений масив може містити пропуски.
+                    </li>
+                    <li>
+                        <strong>Додавання та видалення.</strong>
+                        Push, pop, shift, unshift, splice.
+                        Spread і filter дозволяють формувати нові масиви.
+                    </li>
+                    <li>
+                        <strong>Push і pop.</strong>
+                        Push додає в кінець і повертає нову довжину.
+                        Pop видаляє та повертає останній елемент.
+                    </li>
+                    <li>
+                        <strong>Shift і unshift.</strong>
+                        Shift видаляє перший елемент;
+                        unshift додає елементи на початок.
+                    </li>
+                    <li>
+                        <strong>Slice і splice.</strong>
+                        Slice повертає поверхневу копію частини масиву
+                        без зміни оригіналу.
+                        Splice змінює масив, видаляючи або вставляючи
+                        елементи, та повертає видалені елементи.
+                    </li>
+                    <li>
+                        <strong>IndexOf та includes.</strong>
+                        IndexOf повертає індекс або -1.
+                        Includes повертає логічний результат перевірки наявності.
+                    </li>
+                    <li>
+                        <strong>Функція.</strong>
+                        Викликувана одиниця коду для виконання певного
+                        завдання. Може приймати аргументи й повертати результат;
+                        назва функції не є обов'язковою.
+                    </li>
+                    <li>
+                        <strong>Способи створення функцій.</strong>
+                        Function Declaration, Function Expression,
+                        стрілочні функції та методи об'єктів.
+                        Також існує конструктор Function.
+                    </li>
+                    <li>
+                        <strong>Параметри й аргументи.</strong>
+                        Параметри записують в оголошенні функції;
+                        аргументи передають під час виклику.
+                    </li>
+                    <li>
+                        <strong>Return.</strong>
+                        Завершує функцію й повертає значення.
+                        Порожній return або завершення звичайної функції
+                        без return дає undefined.
+                    </li>
+                    <li>
+                        <strong>Стрілочна функція.</strong>
+                        Використовує =&gt;, може мати скорочене тіло
+                        та неявне повернення. Не має власних this
+                        та arguments і не є конструктором.
+                    </li>
+                    <li>
+                        <strong>Область видимості.</strong>
+                        Визначає доступність імен у коді.
+                        Є глобальна, модульна, функціональна
+                        та блокова області видимості.
+                    </li>
+                    <li>
+                        <strong>Function Declaration і Function Expression.</strong>
+                        Оголошення функції зазвичай доступне до свого
+                        текстового розташування в межах відповідної області.
+                        Функціональний вираз створює функцію під час
+                        обчислення виразу; доступ до змінної залежить
+                        від способу її оголошення.
+                    </li>
+                    <li>
+                        <strong>Callback.</strong>
+                        Функція, передана іншому коду для виклику.
+                        Використовується в методах масивів,
+                        обробниках подій і таймерах.
+                        Не обов'язково є асинхронною.
+                    </li>
+                    <li>
+                        <strong>Переваги функцій і методів масивів.</strong>
+                        Повторне використання коду, зменшення дублювання,
+                        зрозуміла структура, простіше тестування
+                        та декларативне опрацювання колекцій.
+                    </li>
+                </ol>
+            </section>
+
+            <section id="lab4-conclusion" class="report-section">
+                <h2>Висновки</h2>
+                <p>
+                    У підготовлених розв'язках застосовано умовні
+                    оператори, switch, шаблонні рядки, функції,
+                    одновимірні та двовимірні масиви.
+                    Розглянуто пошук елементів за умовою,
+                    сортування методом вибору, роботу з DOM
+                    і перевірку введених даних.
+                </p>
+                <p>
+                    Індивідуальні завдання варіанта 7 охоплюють
+                    пошук елементів різного знака, сортування масиву
+                    за зменшенням і побудову нормалізованої гістограми.
+                </p>
+            </section>
+
+        </div>
+    </div>
+</section>
 
 
         <!-- =================================================
@@ -1272,7 +2340,714 @@
              ================================================= -->
 
         <section id="lab5" class="lab-content">
-        </section>
+
+    <div class="lab-title">
+        <h2>Лабораторна робота №5</h2>
+        <p>
+            Об'єкт. Методи об'єкта. Масив об'єктів.
+            Деструктуризація об'єктів. Callback.
+            Стрілочні функції. Стрілочні функції як колбеки.
+            Перебираючі методи масиву.
+        </p>
+    </div>
+
+    <div class="lab-layout">
+
+        <aside class="side-navigation">
+            <a href="#lab5-topic">Тема та мета</a>
+            <a href="#lab5-tasks">Перелік завдань</a>
+            <a href="#lab5-objects">Об'єкти</a>
+            <a href="#lab5-methods">Методи об'єкта</a>
+            <a href="#lab5-arrays">Масиви об'єктів</a>
+            <a href="#lab5-destructuring">Деструктуризація</a>
+            <a href="#lab5-callback">Callback-функції</a>
+            <a href="#lab5-arrow">Стрілочні функції</a>
+            <a href="#lab5-iteration">Перебираючі методи</a>
+            <a href="#lab5-control">Контрольні запитання</a>
+            <a href="#lab5-practice">Практичні контрольні завдання</a>
+            <a href="#lab5-conclusion">Висновки</a>
+        </aside>
+
+        <div class="lab-main-content">
+
+            <section id="lab5-topic" class="report-section">
+                <h2>Тема та мета</h2>
+
+                <h3>Тема</h3>
+                <p>
+                    Об'єкт. Методи об'єкта. Масив об'єктів.
+                    Деструктуризація об'єктів. Callback.
+                    Стрілочні функції. Стрілочні функції як колбеки.
+                    Перебираючі методи масиву.
+                </p>
+
+                <h3>Мета</h3>
+                <p>
+                    Придбати практичні навички роботи з об'єктами,
+                    методами об'єктів, масивами об'єктів,
+                    деструктуризацією, callback-функціями,
+                    стрілочними функціями та перебираючими
+                    методами масиву.
+                </p>
+
+                <p><strong>Варіант:</strong> 7.</p>
+
+                <h3>Організація програмного коду</h3>
+                <p>
+                    Логіку основних завдань винесено в
+                    <code>js/lesson-5.js</code>.
+                    Кожне завдання оформлено окремою функцією,
+                    а його умову записано в коментарі.
+                    На сторінці виконання передбачено кнопки запуску
+                    та текстовий блок результатів.
+                </p>
+
+                <pre><code>&lt;script src="js/lesson-5.js"&gt;&lt;/script&gt;</code></pre>
+            </section>
+
+            <section id="lab5-tasks" class="report-section">
+                <h2>Перелік основних завдань</h2>
+
+                <table class="example-table">
+                    <thead>
+                        <tr>
+                            <th>Тематичний розділ</th>
+                            <th>Номери завдань</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Об'єкт</td><td>7, 10</td></tr>
+                        <tr><td>Методи об'єкта</td><td>1, 7</td></tr>
+                        <tr><td>Масив об'єктів</td><td>3, 7</td></tr>
+                        <tr><td>Деструктуризація</td><td>2, 7, 9</td></tr>
+                        <tr><td>Callback-функції</td><td>4, 7</td></tr>
+                        <tr><td>Стрілочні функції</td><td>3, 7</td></tr>
+                        <tr><td>Стрілочні функції як callback</td><td>1, 7, 9</td></tr>
+                        <tr><td>Перебираючі методи масиву</td><td>2, 7, 10</td></tr>
+                    </tbody>
+                </table>
+               
+            </section>
+
+            <section id="lab5-objects" class="report-section">
+                <h2>Об'єкти</h2>
+
+                <h3>Завдання 7. Видалення властивостей</h3>
+                <p>
+                    Створити об'єкт laptop із властивостями
+                    brand, model, processor, ram, price.
+                    Видалити processor і ram за допомогою delete.
+                    Вивести об'єкт до та після видалення.
+                </p>
+
+                <pre><code>const laptop = {
+    brand: "Lenovo",
+    model: "ThinkPad E15",
+    processor: "Intel Core i5",
+    ram: 16,
+    price: 28000
+};
+
+console.log("До видалення:", { ...laptop });
+
+delete laptop.processor;
+delete laptop.ram;
+
+console.log("Після видалення:", laptop);</code></pre>
+
+                <h3>Завдання 10. Перевірка наявності властивостей</h3>
+                <p>
+                    Створити об'єкт student із властивостями
+                    name, age, group, email.
+                    За допомогою in перевірити наявність email і phone.
+                </p>
+
+                <pre><code>const student = {
+    name: "Олександр",
+    age: 19,
+    group: "ІП-41",
+    email: "student@gmail.com"
+};
+
+console.log("email" in student);
+console.log("phone" in student);</code></pre>
+
+                <p>
+                    У прикладі email є властивістю об'єкта,
+                    а phone відсутня. Оператор in також враховує
+                    успадковані властивості.
+                </p>
+            </section>
+
+            <section id="lab5-methods" class="report-section">
+                <h2>Методи опрацювання об'єктів</h2>
+
+                <h3>Завдання 1. Отримання ключів</h3>
+                <p>
+                    Метод Object.keys() повертає масив власних
+                    перелічуваних рядкових ключів об'єкта.
+                </p>
+
+                <pre><code>const student = {
+    name: "Олександр",
+    age: 19,
+    specialty: "Інженерія програмного забезпечення",
+    course: 2,
+    group: "ІП-41"
+};
+
+console.log(Object.keys(student));</code></pre>
+
+                <h3>Завдання 7. Об'єднання об'єктів</h3>
+                <p>
+                    За допомогою Object.assign() об'єднуються
+                    відомості про користувача та його контакти.
+                    Порожній перший аргумент дозволяє не змінювати
+                    вихідні об'єкти.
+                </p>
+
+                <pre><code>const user = {
+    firstName: "Олександр",
+    lastName: "Протасов",
+    age: 19
+};
+
+const contacts = {
+    email: "student@gmail.com",
+    phone: "+380501234567",
+    city: "Київ"
+};
+
+const userProfile = Object.assign({}, user, contacts);
+
+console.log(userProfile);</code></pre>
+
+                <p class="report-note">
+                    Значення в об'єктах є навчальними прикладами,
+                    а не підтвердженими особистими чи контактними даними.
+                </p>
+            </section>
+
+            <section id="lab5-arrays" class="report-section">
+                <h2>Масиви об'єктів</h2>
+
+                <h3>Завдання 3. Перша й остання книги</h3>
+                <p>
+                    Для отримання першого елемента використовується
+                    індекс 0, останнього — довжина масиву мінус один.
+                </p>
+
+                <pre><code>console.log(books[0].title);
+console.log(books[books.length - 1].title);</code></pre>
+
+                <h3>Завдання 7. Видалення об'єкта за ідентифікатором</h3>
+                <p>
+                    Опрацьовується масив товарів із властивостями
+                    id, name, price. Для вилучення запису потрібно
+                    знайти елемент за ідентифікатором і видалити його
+                    або сформувати новий масив без цього елемента.
+                </p>
+            </section>
+
+            <section id="lab5-destructuring" class="report-section">
+                <h2>Деструктуризація об'єктів</h2>
+
+                <p>
+                    Деструктуризація дає змогу отримати потрібні
+                    властивості об'єкта в окремі змінні,
+                    перейменувати їх та встановити значення
+                    за замовчуванням.
+                </p>
+
+                <h3>Приклад синтаксису</h3>
+                <pre><code>const student = {
+    name: "Олена",
+    age: 19,
+    avg: 95
+};
+
+const {
+    name: studentName,
+    avg,
+    group = "Не вказано"
+} = student;
+
+console.log(studentName, avg, group);</code></pre>
+
+                <p>
+                    У добірці основних завдань цього розділу:
+                    №2, №7 і №9.
+                </p>
+            </section>
+
+            <section id="lab5-callback" class="report-section">
+                <h2>Callback-функції</h2>
+
+                <p>
+                    Callback-функція передається іншій функції
+                    як аргумент. Функція-отримувач визначає,
+                    коли та з якими аргументами її викликати.
+                </p>
+
+                <h3>Синхронний виклик</h3>
+                <pre><code>function calculate(a, b, operation) {
+    return operation(a, b);
+}
+
+console.log(calculate(6, 3, (a, b) =&gt; a + b));</code></pre>
+
+                <h3>Відкладений виклик</h3>
+                <pre><code>setTimeout(() =&gt; {
+    console.log("Виконано відкладений callback");
+}, 3000);</code></pre>
+
+                <p>
+                    У добірці основних завдань цього розділу:
+                    №4 і №7.
+                </p>
+            </section>
+
+            <section id="lab5-arrow" class="report-section">
+                <h2>Стрілочні функції та callback</h2>
+
+                <p>
+                    Стрілочні функції використовуються для короткого
+                    запису обчислень і функцій зворотного виклику.
+                    Якщо тіло складається з одного виразу без
+                    фігурних дужок, результат повертається неявно.
+                </p>
+
+                <pre><code>const multiply = (a, b) =&gt; a * b;
+
+const numbers = [1, 2, 3];
+const doubled = numbers.map(number =&gt; number * 2);
+
+console.log(multiply(4, 5));
+console.log(doubled);</code></pre>
+
+                <p>
+                    Завдання зі стрілочних функцій: №3 і №7.
+                    Завдання зі стрілочних функцій як callback:
+                    №1, №7 і №9.
+                </p>
+            </section>
+
+            <section id="lab5-iteration" class="report-section">
+                <h2>Перебираючі методи масиву</h2>
+
+                <ul>
+                    <li><code>forEach()</code> — виконання дій для елементів.</li>
+                    <li><code>map()</code> — перетворення елементів у новий масив.</li>
+                    <li><code>filter()</code> — відбір елементів за умовою.</li>
+                    <li><code>find()</code> — пошук першого відповідного елемента.</li>
+                    <li><code>some()</code> — перевірка існування відповідного елемента.</li>
+                    <li><code>every()</code> — перевірка відповідності всіх елементів.</li>
+                    <li><code>reduce()</code> — накопичення результату.</li>
+                </ul>
+
+                <p>
+                    У добірці основних завдань цього розділу:
+                    №2, №7 і №10.
+                    Приклади опрацювання масиву студентів
+                    наведено в практичних контрольних завданнях.
+                </p>
+            </section>
+
+            <section id="lab5-control" class="report-section">
+                <h2>Відповіді на контрольні запитання</h2>
+
+                <ol>
+                    <li>
+                        <strong>Об'єкт і його призначення.</strong>
+                        Колекція властивостей, яка об'єднує дані
+                        та поведінку певної сутності.
+                    </li>
+                    <li>
+                        <strong>Літерал об'єкта.</strong>
+                        Створюється фігурними дужками:
+                        <code>const user = { name: "Олена" };</code>.
+                    </li>
+                    <li>
+                        <strong>Властивості.</strong>
+                        Мають ключі та значення.
+                        Значенням може бути будь-який тип JavaScript.
+                    </li>
+                    <li>
+                        <strong>Доступ до властивостей.</strong>
+                        Через крапку або квадратні дужки:
+                        <code>user.name</code>, <code>user["name"]</code>.
+                    </li>
+                    <li>
+                        <strong>Додавання, зміна, видалення.</strong>
+                        Присвоєння створює або змінює властивість;
+                        delete видаляє властивість, якщо це дозволено
+                        її характеристиками.
+                    </li>
+                    <li>
+                        <strong>Метод.</strong>
+                        Властивість, значенням якої є функція.
+                        Виконує дію, пов'язану з об'єктом.
+                    </li>
+                    <li>
+                        <strong>This у методах.</strong>
+                        У звичайному виклику obj.method()
+                        посилається на obj.
+                        Загалом значення this залежить від способу виклику.
+                    </li>
+                    <li>
+                        <strong>Масив об'єктів.</strong>
+                        Колекція записів, наприклад студентів,
+                        товарів або персонажів.
+                    </li>
+                    <li>
+                        <strong>Доступ до властивості об'єкта в масиві.</strong>
+                        Спочатку індекс, потім властивість:
+                        <code>students[0].name</code>.
+                    </li>
+                    <li>
+                        <strong>Додавання й видалення об'єктів.</strong>
+                        Push, unshift, pop, shift, splice.
+                        Filter створює новий масив без небажаних записів.
+                    </li>
+                    <li>
+                        <strong>Деструктуризація.</strong>
+                        Синтаксис отримання властивостей у змінні.
+                        Скорочує повторні звернення до об'єкта.
+                    </li>
+                    <li>
+                        <strong>Отримання кількох властивостей.</strong>
+                        <code>const { name, age } = student;</code>.
+                    </li>
+                    <li>
+                        <strong>Перейменування.</strong>
+                        <code>const { name: studentName } = student;</code>.
+                    </li>
+                    <li>
+                        <strong>Значення за замовчуванням.</strong>
+                        Застосовується, коли отримане значення —
+                        undefined, але не null.
+                    </li>
+                    <li>
+                        <strong>Callback і принцип роботи.</strong>
+                        Передається іншій функції, яка викликає його
+                        відповідно до своєї логіки.
+                    </li>
+                    <li>
+                        <strong>Передавання функції.</strong>
+                        Передають посилання на функцію або
+                        функціональний вираз:
+                        <code>run(callback)</code>.
+                    </li>
+                    <li>
+                        <strong>Синхронні й асинхронні callback.</strong>
+                        Синхронний виконується під час поточного виклику.
+                        Асинхронний запускається пізніше, наприклад
+                        після таймера чи події.
+                    </li>
+                    <li>
+                        <strong>Стрілочна функція.</strong>
+                        Функціональний вираз із синтаксисом =&gt;.
+                    </li>
+                    <li>
+                        <strong>Особливості синтаксису.</strong>
+                        Для одного простого параметра дужки необов'язкові.
+                        Для одного виразу можна опустити фігурні дужки
+                        та return.
+                    </li>
+                    <li>
+                        <strong>Відмінність від звичайної функції.</strong>
+                        Не має власних this та arguments,
+                        не може викликатися через new.
+                        Створюється під час обчислення виразу.
+                    </li>
+                    <li>
+                        <strong>Неявне повернення.</strong>
+                        Вираз після =&gt; без фігурних дужок
+                        автоматично стає результатом.
+                    </li>
+                    <li>
+                        <strong>This у стрілочній функції.</strong>
+                        Успадковується із зовнішнього лексичного
+                        контексту й не змінюється через call, apply або bind.
+                    </li>
+                    <li>
+                        <strong>Стрілочна функція як callback.</strong>
+                        Передається аргументом, наприклад:
+                        <code>numbers.map(n =&gt; n * 2)</code>.
+                    </li>
+                    <li>
+                        <strong>Перебираючі методи.</strong>
+                        Викликають callback для опрацювання елементів:
+                        перетворення, відбору, пошуку чи перевірки.
+                        Деякі завершуються до обходу всього масиву.
+                    </li>
+                    <li>
+                        <strong>ForEach.</strong>
+                        Виконує callback для наявних елементів.
+                        Повертає undefined, а не новий масив.
+                    </li>
+                    <li>
+                        <strong>Map і відмінність від forEach.</strong>
+                        Map формує новий масив результатів callback.
+                        ForEach призначений насамперед для побічних дій.
+                    </li>
+                    <li>
+                        <strong>Filter.</strong>
+                        Повертає новий масив елементів,
+                        для яких результат callback є істинним.
+                    </li>
+                    <li>
+                        <strong>Find.</strong>
+                        Повертає перший відповідний елемент
+                        або undefined, якщо збігів немає.
+                    </li>
+                    <li>
+                        <strong>Find і findIndex.</strong>
+                        Find повертає значення елемента,
+                        findIndex — індекс або -1.
+                    </li>
+                    <li>
+                        <strong>Some та every.</strong>
+                        Some перевіряє хоча б один збіг,
+                        every — відповідність усіх елементів.
+                        Для порожнього масиву some дає false,
+                        every — true.
+                    </li>
+                    <li>
+                        <strong>Типи результатів методів.</strong>
+                        Map, filter, slice, concat повертають масив.
+                        Some, every, includes — логічне значення.
+                    </li>
+                    <li>
+                        <strong>Стрілочні функції з методами.</strong>
+                        Використовуються як callback:
+                        <code>students.some(s =&gt; s.avg === 100)</code>.
+                    </li>
+                    <li>
+                        <strong>Відбір за властивістю.</strong>
+                        <code>students.filter(s =&gt; s.avg &gt; 80)</code>.
+                    </li>
+                    <li>
+                        <strong>Масив окремих властивостей.</strong>
+                        <code>students.map(s =&gt; s.name)</code>.
+                    </li>
+                    <li>
+                        <strong>Переваги перебираючих методів.</strong>
+                        Читабельний декларативний код, менше ручних
+                        лічильників і зручне поєднання операцій.
+                        Map і filter самі не змінюють вихідний масив,
+                        але callback може змінити спільні об'єкти.
+                    </li>
+                </ol>
+            </section>
+
+            <section id="lab5-practice" class="report-section">
+                <h2>Практичні контрольні завдання</h2>
+
+                <p>
+                    Нижче наведено послідовну реалізацію 12 завдань.
+                    Дані книг і студентів використано як навчальні приклади.
+                    Код призначений для окремого запуску в Console
+                    або в JavaScript-файлі.
+                </p>
+
+                <h3>Завдання 1–2. Об'єкт book і його метод</h3>
+
+                <pre><code>/*
+1. Створити об'єкт book із властивостями title, author, year, price.
+   Вивести значення всіх властивостей у консоль.
+*/
+const book = {
+    title: "Гобіт",
+    author: "Дж. Р. Р. Толкін",
+    year: 1937,
+    price: 350
+};
+
+console.log("Назва:", book.title);
+console.log("Автор:", book.author);
+console.log("Рік:", book.year);
+console.log("Ціна:", book.price);
+
+/*
+2. Додати до об'єкта метод, який формує та повертає
+   інформаційний рядок про книгу.
+*/
+book.getInfo = function () {
+    return `«${this.title}», автор: ${this.author}, `
+        + `${this.year} р., ціна: ${this.price} грн`;
+};
+
+console.log(book.getInfo());</code></pre>
+
+                <h3>Завдання 3–4. Масив студентів і деструктуризація</h3>
+
+                <pre><code>/*
+3. Створити масив із п'яти об'єктів student,
+   кожен з яких містить ім'я, вік та середній бал.
+*/
+const students = [
+    { name: "Олена", age: 19, avg: 95 },
+    { name: "Андрій", age: 20, avg: 72 },
+    { name: "Марія", age: 18, avg: 88 },
+    { name: "Іван", age: 21, avg: 60 },
+    { name: "Петро", age: 19, avg: 100 }
+];
+
+console.log(students);
+
+/*
+4. Використати деструктуризацію для отримання
+   імені та середнього бала студента.
+*/
+const { name: studentName, avg: averageGrade } = students[0];
+
+console.log(`Ім'я: ${studentName}`);
+console.log(`Середній бал: ${averageGrade}`);</code></pre>
+
+                <h3>Завдання 5–6. Callback і стрілочна функція</h3>
+
+                <pre><code>/*
+5. Створити функцію, яка приймає два числа та
+   callback-функцію для виконання арифметичної операції.
+*/
+function calculate(a, b, operation) {
+    return operation(a, b);
+}
+
+console.log("Додавання:", calculate(6, 3, (a, b) =&gt; a + b));
+console.log("Віднімання:", calculate(6, 3, (a, b) =&gt; a - b));
+console.log("Множення:", calculate(6, 3, (a, b) =&gt; a * b));
+console.log("Ділення:", calculate(6, 3, (a, b) =&gt; a / b));
+
+/*
+6. Переписати звичайну функцію обчислення добутку
+   двох чисел у вигляді стрілочної функції.
+*/
+function multiplyRegular(a, b) {
+    return a * b;
+}
+
+const multiplyArrow = (a, b) =&gt; a * b;
+
+console.log(multiplyRegular(4, 5));
+console.log(multiplyArrow(4, 5));</code></pre>
+
+                <h3>Завдання 7–8. ForEach і map</h3>
+
+                <pre><code>/*
+7. За допомогою forEach() вивести імена всіх студентів.
+*/
+students.forEach(student =&gt; {
+    console.log(student.name);
+});
+
+/*
+8. За допомогою map() створити новий масив,
+   який містить лише імена студентів.
+*/
+const studentNames = students.map(student =&gt; student.name);
+
+console.log(studentNames);</code></pre>
+
+                <h3>Завдання 9–10. Filter і find</h3>
+
+                <pre><code>/*
+9. За допомогою filter() відібрати студентів,
+   середній бал яких більший за 80.
+*/
+const highGradeStudents = students.filter(
+    student =&gt; student.avg &gt; 80
+);
+
+console.log(highGradeStudents);
+
+/*
+10. За допомогою find() знайти студента за заданим ім'ям.
+*/
+const searchName = "Марія";
+
+const foundStudent = students.find(
+    student =&gt; student.name === searchName
+);
+
+if (foundStudent === undefined) {
+    console.log("Студента не знайдено");
+} else {
+    console.log(foundStudent);
+}</code></pre>
+
+                <h3>Завдання 11–12. Some та every</h3>
+
+                <pre><code>/*
+11. За допомогою some() перевірити, чи є в масиві
+    студент із середнім балом 100.
+*/
+const hasPerfectGrade = students.some(
+    student =&gt; student.avg === 100
+);
+
+console.log("Є студент зі 100 балами:", hasPerfectGrade);
+
+/*
+12. За допомогою every() перевірити, чи всі студенти
+    мають середній бал не нижче 60.
+*/
+const allHavePassingGrade = students.every(
+    student =&gt; student.avg &gt;= 60
+);
+
+console.log(
+    "Усі студенти мають не менше 60 балів:",
+    allHavePassingGrade
+);</code></pre>
+
+                <h3>Очікувані результати для наведених даних</h3>
+                <ul>
+                    <li>
+                        Map формує масив імен:
+                        Олена, Андрій, Марія, Іван, Петро.
+                    </li>
+                    <li>
+                        Filter відбирає Олену, Марію та Петра.
+                    </li>
+                    <li>
+                        Find за ім'ям «Марія» повертає відповідний об'єкт.
+                    </li>
+                    <li>
+                        Some повертає true: Петро має середній бал 100.
+                    </li>
+                    <li>
+                        Every повертає true:
+                        усі наведені значення середнього бала не нижчі за 60.
+                    </li>
+                </ul>
+               
+            </section>
+
+            <section id="lab5-conclusion" class="report-section">
+                <h2>Висновки</h2>
+
+                <p>
+                    У підготовлених розв'язках розглянуто створення
+                    об'єктів, доступ до їхніх властивостей,
+                    видалення властивостей, отримання ключів
+                    та об'єднання об'єктів.
+                    Опрацьовано масиви об'єктів, деструктуризацію,
+                    callback і стрілочні функції.
+                </p>
+
+                <p>
+                    Практичні контрольні завдання демонструють
+                    використання forEach, map, filter, find,
+                    some та every для виведення, перетворення,
+                    пошуку й перевірки даних студентів.
+                </p>
+            </section>
+
+        </div>
+    </div>
+</section>
 
 
         <!-- =================================================
