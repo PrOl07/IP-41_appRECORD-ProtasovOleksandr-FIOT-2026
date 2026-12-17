@@ -228,3 +228,142 @@ function showFormMessage(form, message, type) {
         messageElement.classList.add("form-message-error");
     }
 }
+
+/* ЛР №6. DOM, події, делегування подій.
+   Усі завдання шукають елементи всередині #lab6, щоб не конфліктувати з іншими ЛР. */
+(() => {
+    const root = document.querySelector('#lab6');
+    if (!root) return;
+
+    /* ---------- Делегування подій: модальне вікно з описом елемента ----------
+       При виборі елемента колекції відкрити модальне вікно з його описом. */
+    const items = root.querySelector('#lab6-items');
+    const modal = root.querySelector('#lab6-modal');
+    const modalTitle = root.querySelector('#lab6-modal-title');
+    const modalDesc = root.querySelector('#lab6-modal-desc');
+
+    const closeModal = () => { modal.hidden = true; };
+
+    items.addEventListener('click', (event) => {
+        const item = event.target.closest('.lab6-item'); // один обробник на весь список
+        if (!item || !items.contains(item)) return;
+        modalTitle.textContent = item.dataset.title;
+        modalDesc.textContent = item.dataset.desc;
+        modal.hidden = false;
+    });
+
+    root.querySelector('#lab6-modal-close').addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); }); // клік по фону
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+    /* ---------- Завдання 1 ----------
+       Кнопка "SHOW ME" виводить значення поля введення в консоль. */
+    const t1Input = root.querySelector('#lab6-t1-input');
+    root.querySelector('#lab6-t1-btn').addEventListener('click', () => {
+        console.log(t1Input.value);
+    });
+
+    /* ---------- Завдання 3 ----------
+       Кнопка "Приховати" ховає введений текст зірочками й змінює назву на "Розкрити";
+       повторне натискання повертає початковий вигляд. */
+    const t3Input = root.querySelector('#lab6-t3-input');
+    const t3Btn = root.querySelector('#lab6-t3-btn');
+    // Початково тип password показує зірочки, тому кнопка має назву "Розкрити".
+    t3Btn.addEventListener('click', () => {
+        const isHidden = t3Input.type === 'password';
+        t3Input.type = isHidden ? 'text' : 'password';
+        t3Btn.textContent = isHidden ? 'Приховати' : 'Розкрити';
+    });
+
+    /* ---------- Завдання 5 ----------
+       Слухач кліку на window: чи клікнув користувач у div#place (true/false). */
+    const place = root.querySelector('#place');
+    window.addEventListener('click', (event) => {
+        console.log(event.target === place);
+    });
+
+    /* ---------- Завдання 7 ----------
+       Порахувати li.item і для кожної категорії вивести заголовок та кількість вкладених li. */
+    const categories = root.querySelector('#categories');
+    console.log(`Number of categories: ${categories.children.length}`);
+
+    categories.querySelectorAll('.item').forEach((category) => {
+        const title = category.firstElementChild.textContent; // навігація DOM: h2
+        const count = category.querySelectorAll('li').length;
+        console.log(`Category: ${title}`);
+        console.log(`Elements: ${count}`);
+    });
+
+    /* ---------- Завдання 8 ----------
+       Форма логіна: submit, без перезавантаження, валідація через JS, elements, reset. */
+    const loginForm = root.querySelector('.login-form');
+    loginForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+
+        const { email, password } = event.currentTarget.elements;
+        if (email.value.trim() === '' || password.value.trim() === '') {
+            alert('All form fields must be filled in');
+            return;
+        }
+
+        const data = {
+            email: email.value.trim(),
+            password: password.value.trim(),
+        };
+        console.log(data);
+        event.currentTarget.reset();
+    });
+
+    /* ---------- Завдання 9 ----------
+       Зміна кольору фону body по кліку; значення виводиться в span.color. */
+    function getRandomHexColor() {
+        return `#${Math.floor(Math.random() * 16777215)
+            .toString(16)
+            .padStart(6, 0)}`;
+    }
+
+    const colorSpan = root.querySelector('.widget .color');
+    root.querySelector('.change-color').addEventListener('click', () => {
+        const color = getRandomHexColor();
+        document.body.style.backgroundColor = color;
+        colorSpan.textContent = color;
+    });
+
+    /* ---------- Завдання 10 ----------
+       Створення й очищення колекції елементів. */
+    const controls = root.querySelector('#controls');
+    const amountInput = controls.querySelector('input');
+    const boxes = root.querySelector('#boxes');
+
+    function createBoxes(amount) {
+        destroyBoxes(); // нова колекція замінює стару
+        const fragment = document.createDocumentFragment();
+        let size = 30; // перший елемент 30x30, кожен наступний більший на 10px
+
+        for (let i = 0; i < amount; i += 1) {
+            const box = document.createElement('div');
+            box.style.width = `${size}px`;
+            box.style.height = `${size}px`;
+            box.style.backgroundColor = getRandomHexColor();
+            fragment.append(box);
+            size += 10;
+        }
+        boxes.append(fragment);
+    }
+
+    function destroyBoxes() {
+        boxes.innerHTML = '';
+    }
+
+    controls.querySelector('[data-create]').addEventListener('click', () => {
+        const amount = Number(amountInput.value);
+        if (amountInput.value.trim() === '' || !Number.isInteger(amount) || amount < 1 || amount > 100) {
+            alert('Введіть ціле число від 1 до 100');
+            return;
+        }
+        createBoxes(amount);
+        amountInput.value = '';
+    });
+
+    controls.querySelector('[data-destroy]').addEventListener('click', destroyBoxes);
+})();
