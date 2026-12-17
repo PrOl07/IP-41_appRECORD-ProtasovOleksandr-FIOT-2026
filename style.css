@@ -1560,6 +1560,18 @@ footer {
     .v4-card { flex-basis: 45%; }
 }
 
+.lab6-items { list-style: none; padding: 0; display: flex; gap: 10px; flex-wrap: wrap; }
+.lab6-item { padding: 10px 16px; border: 1px solid #888; border-radius: 6px; cursor: pointer; }
+.lab6-item:hover { background: rgba(128, 128, 128, 0.2); }
+
+.lab6-modal { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.6);
+    display: flex; align-items: center; justify-content: center; z-index: 1000; }
+.lab6-modal[hidden] { display: none; }
+.lab6-modal-box { background: #fff; color: #222; padding: 24px; border-radius: 8px; max-width: 420px; }
+
+#place { width: 300px; height: 150px; background: green; }
+
+#boxes { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 4px; margin-top: 12px; }
 /* =========================================================
    ЗАВЕРШЕННЯ СТИЛІВ
    ========================================================= */
